@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.qianlive.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.qianlive.app'
+        minSdk 34
+        targetSdk 35
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // On-device OCR. No API key and no per-request cloud charge.
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+}

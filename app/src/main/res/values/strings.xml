@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">QianLive</string>
+    <string name="accessibility_service_description">Membaca teks timer pada area Scan Timer di layar untuk memberi panduan lokal. Tidak melakukan tap atau swipe otomatis.</string>
+</resources>
